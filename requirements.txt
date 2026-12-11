@@ -1,0 +1,8 @@
+boto3==1.44.23
+duckdb==2.0.1
+matplotlib==3.11.2
+numpy==2.5.3
+pandas==3.0.5
+pillow==13.0.0
+scikit-image==0.26.0
+scipy==1.18.1

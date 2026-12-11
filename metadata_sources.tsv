@@ -1,0 +1,11 @@
+file	url	bytes	sha256	recorded
+plate.csv.gz	https://raw.githubusercontent.com/jump-cellpainting/datasets/main/metadata/plate.csv.gz	9690	541ada1f64816166509a4e2328316d2a6662ba67e257b7ae134cbec9d7079319	2026-12-11
+well.csv.gz	https://raw.githubusercontent.com/jump-cellpainting/datasets/main/metadata/well.csv.gz	5975108	fde9fe0678b8d9973f17e106e4cf7e62017110ee3b700f10e27122e1d5f291a1	2026-12-11
+compound.csv.gz	https://raw.githubusercontent.com/jump-cellpainting/datasets/main/metadata/compound.csv.gz	8595537	8885960e92ebd99eb33699a79129f517e668d78dd94f0d7478d39c9825bd3c0a	2026-12-11
+compound_source.csv.gz	https://raw.githubusercontent.com/jump-cellpainting/datasets/main/metadata/compound_source.csv.gz	384169	229b7adb8eb2418bb4ea14a383550b05b4c6309e2afa90fb2faa225953303e80	2026-12-11
+orf.csv.gz	https://raw.githubusercontent.com/jump-cellpainting/datasets/main/metadata/orf.csv.gz	550505	9c7ec4b0fa460a3a30f270a15f11b5e85cef9dd105c8a0ab8ab50f6cc98894b8	2026-12-11
+crispr.csv.gz	https://raw.githubusercontent.com/jump-cellpainting/datasets/main/metadata/crispr.csv.gz	64933	55e36e6802c6fc5f8e5d5258554368d64601f1847205e0fceb28a2c246c8d1ed	2026-12-11
+perturbation_control.csv	https://raw.githubusercontent.com/jump-cellpainting/datasets/main/metadata/perturbation_control.csv	740	f513c4017555efa486d07c3e9924944d5b0c44d2f2e76ca6e1fc934f5f718ef6	2026-12-11
+microscope_config.csv	https://raw.githubusercontent.com/jump-cellpainting/datasets/main/metadata/microscope_config.csv	1066	b9e1d8420592e99ccc7adca65c5e5800200ee351c784819c24f8215031dea089	2026-12-11
+microscope_filter.csv	https://raw.githubusercontent.com/jump-cellpainting/datasets/main/metadata/microscope_filter.csv	1680	9f3bb40ca527ecfbbfb6feac5d3fe1716b3fa2b0eb9b1b19230699485f1dc8d8	2026-12-11
+cellprofiler_version.csv	https://raw.githubusercontent.com/jump-cellpainting/datasets/main/metadata/cellprofiler_version.csv	259	fed0eccf15f5309fd51723f17465673086daa6e1f542687ec2500c9f5f8ad316	2026-12-11

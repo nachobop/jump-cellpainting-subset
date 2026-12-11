@@ -1,0 +1,8 @@
+# downloaded metadata, load_data tables, images and the DuckDB file (scripts 01-05)
+data/
+# results (script 06); the example figure is kept in docs/
+outputs/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
